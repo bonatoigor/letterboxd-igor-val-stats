@@ -1,10 +1,10 @@
 {
     "General_Info": [
         {
-            "Total_Movies": 265,
-            "Compatibility": 92.3,
-            "Sum_Rating_Igor": 782.0,
-            "Sum_Rating_Valeria": 765.5,
+            "Total_Movies": 271,
+            "Compatibility": 92.1,
+            "Sum_Rating_Igor": 802.0,
+            "Sum_Rating_Valeria": 781.0,
             "Avatar_Igor": "https://a.ltrbxd.com/resized/avatar/upload/5/9/9/7/8/8/shard/avtr-0-1000-0-1000-crop.jpg",
             "Avatar_Valeria": "https://a.ltrbxd.com/resized/avatar/upload/9/4/0/5/5/6/8/shard/avtr-0-1000-0-1000-crop.jpg"
         }
@@ -23174,6 +23174,574 @@
             ],
             "Rating_Igor": 3.0,
             "Rating_Valeria": 3.0
+        },
+        {
+            "id": 266,
+            "Film_title": "Tumbbad",
+            "Poster_Movie": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/z1xOCxw780WFJC5uCTMfCkQ4Agi.jpg",
+            "Release_year": 2018,
+            "Director": "Rahi Anil Barve",
+            "Cast": [
+                "Sohum Shah",
+                "Mohammad Samad",
+                "Harsh K.",
+                "Jyoti Malshe",
+                "Dhundiraj Prabhakar Jogalekar",
+                "Rudra Soni",
+                "Madhav Hari Joshi",
+                "Piyush Kaushik",
+                "Anita Date-Kelkar",
+                "Deepak Damle"
+            ],
+            "Average_rating": 3.7,
+            "Genres": [
+                "Horror",
+                "Fantasy"
+            ],
+            "Themes": [
+                "Horror, the undead and monster classics",
+                "Intense violence and sexual transgression"
+            ],
+            "Nanogenres": [
+                "Terrifying, haunted, and supernatural horror",
+                "Creepy, chilling, and terrifying horror",
+                "Twisted dark psychological thriller",
+                "Gothic and eerie haunting horror",
+                "Surreal and thought-provoking visions of life and death"
+            ],
+            "Runtime": 113,
+            "Countries": [
+                "India",
+                "Sweden"
+            ],
+            "Original_language": "English",
+            "Spoken_languages": [
+                "English",
+                "Hindi",
+                "Marathi"
+            ],
+            "Description": "India, 1918. On the outskirts of Tumbbad, a cursed village where it always rains, Vinayak, along with his mother and his brother, care of a mysterious old woman who keeps the secret of an ancestral treasure that Vinayak gets obsessed with.",
+            "Studios": [
+                "Filmgate Films",
+                "Film i Väst",
+                "Sohum Shah FIlms",
+                "Colour Yellow Productions",
+                "Eros International"
+            ],
+            "Film_URL": "https://letterboxd.com/film/tumbbad/",
+            "Similar_Films": [
+                {
+                    "id": "1245995",
+                    "slug": "tumbbad-ii",
+                    "title": "Tumbbad II",
+                    "year": 2027,
+                    "url": "https://letterboxd.com/film/tumbbad-ii/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/zk7YgxTN6yRylkA684C51bt20n1.jpg"
+                }
+            ],
+            "Rating_Igor": 2.5,
+            "Rating_Valeria": 2.0
+        },
+        {
+            "id": 267,
+            "Film_title": "Triangle",
+            "Poster_Movie": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/cRlMrbc4Iof7vN0ZqHwJnMBYBLi.jpg",
+            "Release_year": 2009,
+            "Director": "Christopher Smith",
+            "Cast": [
+                "Melissa George",
+                "Liam Hemsworth",
+                "Emma Lung",
+                "Rachael Carpani",
+                "Michael Dorman",
+                "Joshua McIvor",
+                "Henry Nixon",
+                "Jack Taylor",
+                "Bryan Probets"
+            ],
+            "Average_rating": 3.34,
+            "Genres": [
+                "Horror"
+            ],
+            "Themes": [
+                "Intense violence and sexual transgression",
+                "Horror, the undead and monster classics"
+            ],
+            "Nanogenres": [
+                "Twisted dark psychological thriller",
+                "Terrifying, haunted, and supernatural horror",
+                "Gory, gruesome, and slasher horror",
+                "Dreamlike, quirky, and surreal storytelling",
+                "Suspenseful crime thrillers"
+            ],
+            "Runtime": 99,
+            "Countries": [
+                "Australia",
+                "UK"
+            ],
+            "Original_language": "English",
+            "Spoken_languages": [
+                "English"
+            ],
+            "Description": "When Jess sets sail on a yacht with a group of friends, she cannot shake the feeling that there is something wrong.",
+            "Studios": [
+                "Dan Films",
+                "Pictures in Paradise",
+                "Icon Productions",
+                "Creative Europe Media",
+                "UK Film Council",
+                "First Look Pictures"
+            ],
+            "Film_URL": "https://letterboxd.com/film/triangle-2009/",
+            "Similar_Films": [
+                {
+                    "id": "503979",
+                    "slug": "the-call-2020-3",
+                    "title": "The Call",
+                    "year": 2020,
+                    "url": "https://letterboxd.com/film/the-call-2020-3/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/oz8hvZHg7tIdGwh0ErPRhobJKPR.jpg"
+                },
+                {
+                    "id": "46956",
+                    "slug": "ghost-ship",
+                    "title": "Ghost Ship",
+                    "year": 2002,
+                    "url": "https://letterboxd.com/film/ghost-ship/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/n9OjV2LxF3xprnh03KZqyK85G1u.jpg"
+                },
+                {
+                    "id": "769779",
+                    "slug": "the-girl-who-got-away",
+                    "title": "The Girl Who Got Away",
+                    "year": 2021,
+                    "url": "https://letterboxd.com/film/the-girl-who-got-away/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/eCzmo6Lt8YUdq62QzurbgHe4gLS.jpg"
+                },
+                {
+                    "id": "50059",
+                    "slug": "identity",
+                    "title": "Identity",
+                    "year": 2003,
+                    "url": "https://letterboxd.com/film/identity/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/sYgimsiBywqVwJI8H4sETke8m7v.jpg"
+                },
+                {
+                    "id": "452596",
+                    "slug": "in-the-tall-grass-2019",
+                    "title": "In the Tall Grass",
+                    "year": 2019,
+                    "url": "https://letterboxd.com/film/in-the-tall-grass-2019/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/1RxhzwFkAUqMt215Brb06u8P8pn.jpg"
+                },
+                {
+                    "id": "51875",
+                    "slug": "saw",
+                    "title": "Saw",
+                    "year": 2004,
+                    "url": "https://letterboxd.com/film/saw/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/4da0TS3iQ1IzuyhDS8elgkmOfrN.jpg"
+                }
+            ],
+            "Rating_Igor": 4.0,
+            "Rating_Valeria": 3.0
+        },
+        {
+            "id": 268,
+            "Film_title": "The Silent House",
+            "Poster_Movie": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/lVl4kAIVswaPR2mmgUMQ1seYoj9.jpg",
+            "Release_year": 2010,
+            "Director": "Gustavo Hernández",
+            "Cast": [
+                "Florencia Colucci",
+                "Abel Tripaldi",
+                "Gustavo Alonso",
+                "María Salazar"
+            ],
+            "Average_rating": 2.85,
+            "Genres": [
+                "Mystery",
+                "Thriller",
+                "Drama",
+                "Horror"
+            ],
+            "Themes": [
+                "Horror, the undead and monster classics"
+            ],
+            "Nanogenres": [
+                "Terrifying, haunted, and supernatural horror",
+                "Creepy, chilling, and terrifying horror",
+                "Twisted dark psychological thriller",
+                "Gory, gruesome, and slasher horror",
+                "Suspenseful crime thrillers"
+            ],
+            "Runtime": 79,
+            "Countries": [
+                "Uruguay",
+                "France"
+            ],
+            "Original_language": "Spanish",
+            "Spoken_languages": [
+                "Spanish"
+            ],
+            "Description": "Laura and her father Wilson arrive at a cottage off the beaten path in order to repair it since its owner will soon put the house on sale. They will spend the night there in order to start the repairs the following morning. Everything seems to go on smoothly until Laura hears a sound that comes from outside and gets louder and louder in the upper floor of the house. Wilson goes up to see what is going on while she remains downstairs on her own waiting for her father to come down. The plot is based on a true story that occurred in the 1940s in a small village in Uruguay. La casa muda focuses on the last seventy eight minutes, second by second, as Laura tries to leave the house unharmed and discovers the dark secret it hides.",
+            "Studios": [
+                "Elle Driver",
+                "Tokio Films"
+            ],
+            "Film_URL": "https://letterboxd.com/film/the-silent-house/",
+            "Similar_Films": [
+                {
+                    "id": "76978",
+                    "slug": "silent-house",
+                    "title": "Silent House",
+                    "year": 2011,
+                    "url": "https://letterboxd.com/film/silent-house/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/mbkvYlx1scovMi80rOOkNBvgU11.jpg"
+                },
+                {
+                    "id": "89194",
+                    "slug": "the-pact-2012",
+                    "title": "The Pact",
+                    "year": 2012,
+                    "url": "https://letterboxd.com/film/the-pact-2012/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/o0a4iSc5yKEiV15NCTI5GwrZudc.jpg"
+                },
+                {
+                    "id": "68956",
+                    "slug": "sinister",
+                    "title": "Sinister",
+                    "year": 2012,
+                    "url": "https://letterboxd.com/film/sinister/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/nzx10sca3arCeYBAomHan4Q6wa1.jpg"
+                },
+                {
+                    "id": "597052",
+                    "slug": "the-deep-house",
+                    "title": "The Deep House",
+                    "year": 2021,
+                    "url": "https://letterboxd.com/film/the-deep-house/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/5xhAPxRr64oQPEFnUOrttuI4ZEU.jpg"
+                },
+                {
+                    "id": "1099925",
+                    "slug": "oddity-2024",
+                    "title": "Oddity",
+                    "year": 2024,
+                    "url": "https://letterboxd.com/film/oddity-2024/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/3Z9c1tbUhP0QruRjczPHnbx3U2D.jpg"
+                },
+                {
+                    "id": "291112",
+                    "slug": "hell-house-llc",
+                    "title": "Hell House LLC",
+                    "year": 2015,
+                    "url": "https://letterboxd.com/film/hell-house-llc/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/xUSCQEbbAy3Lv6r00RfXtdxhRDX.jpg"
+                }
+            ],
+            "Rating_Igor": 2.5,
+            "Rating_Valeria": 1.0
+        },
+        {
+            "id": 269,
+            "Film_title": "Coming Home in the Dark",
+            "Poster_Movie": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/ubDpUo7z5Kz8HMz2qv2bS66Y9uo.jpg",
+            "Release_year": 2021,
+            "Director": "James Ashcroft",
+            "Cast": [
+                "Daniel Gillies",
+                "Erik Thomson",
+                "Miriama McDowell",
+                "Matthias Luafutu",
+                "Frankie Paratene",
+                "Billy Paratene",
+                "Alan Palmer",
+                "Bailey Cowan",
+                "Timon Zeiss",
+                "Tioti O'Donnell"
+            ],
+            "Average_rating": 3.05,
+            "Genres": [
+                "Horror",
+                "Thriller",
+                "Crime"
+            ],
+            "Themes": [
+                "Intense violence and sexual transgression",
+                "Crime, drugs and gangsters",
+                "Horror, the undead and monster classics"
+            ],
+            "Nanogenres": [
+                "Twisted dark psychological thriller",
+                "Graphic violence and brutal revenge",
+                "Terrifying, haunted, and supernatural horror",
+                "Gripping, intense violent crime",
+                "Suspenseful crime thrillers"
+            ],
+            "Runtime": 93,
+            "Countries": [
+                "New Zealand"
+            ],
+            "Original_language": "English",
+            "Spoken_languages": [
+                "English"
+            ],
+            "Description": "A school teacher is forced to confront a brutal act from his past when a pair of ruthless drifters takes him and his family on a nightmare road-trip.",
+            "Studios": [
+                "Light in the Dark Productions",
+                "Homecoming Productions Ltd."
+            ],
+            "Film_URL": "https://letterboxd.com/film/coming-home-in-the-dark/",
+            "Similar_Films": [
+                {
+                    "id": "43830",
+                    "slug": "eden-lake",
+                    "title": "Eden Lake",
+                    "year": 2008,
+                    "url": "https://letterboxd.com/film/eden-lake/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/tOg6ElTe1mJwaCFN0172U4oso22.jpg"
+                },
+                {
+                    "id": "17132",
+                    "slug": "kidnapped-2010",
+                    "title": "Kidnapped",
+                    "year": 2010,
+                    "url": "https://letterboxd.com/film/kidnapped-2010/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/26H9sh943M4ZYbyvTRfKdm7mzNr.jpg"
+                },
+                {
+                    "id": "47710",
+                    "slug": "funny-games-2007",
+                    "title": "Funny Games",
+                    "year": 2007,
+                    "url": "https://letterboxd.com/film/funny-games-2007/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/zs92sAOh3Q0kDIJkgaJFTBzSFka.jpg"
+                },
+                {
+                    "id": "748943",
+                    "slug": "speak-no-evil-2022",
+                    "title": "Speak No Evil",
+                    "year": 2022,
+                    "url": "https://letterboxd.com/film/speak-no-evil-2022/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/ukYuuFzPTumN1QNpQyz863bcNvr.jpg"
+                },
+                {
+                    "id": "46418",
+                    "slug": "funny-games",
+                    "title": "Funny Games",
+                    "year": 1997,
+                    "url": "https://letterboxd.com/film/funny-games/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/48uCNgdyYIoN4ayWjTpLaqSDcWI.jpg"
+                },
+                {
+                    "id": "343834",
+                    "slug": "killing-ground",
+                    "title": "Killing Ground",
+                    "year": 2016,
+                    "url": "https://letterboxd.com/film/killing-ground/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/tvGAHwX3DsEeJbA9BHL5s114Xw2.jpg"
+                }
+            ],
+            "Rating_Igor": 3.0,
+            "Rating_Valeria": 2.0
+        },
+        {
+            "id": 270,
+            "Film_title": "You Can See Everything",
+            "Poster_Movie": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+            "Release_year": 2026,
+            "Director": "Nathan Fielder",
+            "Cast": [
+                "Elizabeth Holmes",
+                "Nathan Fielder",
+                "Billy Evans",
+                "Amanda Seyfried",
+                "Christopher Abbott",
+                "Lance Oppenheim",
+                "Gary Wilmes",
+                "Phillip Andre Botello"
+            ],
+            "Average_rating": 4.62,
+            "Genres": [
+                "Documentary"
+            ],
+            "Themes": [
+                "Humanity and the world around us"
+            ],
+            "Nanogenres": [
+                "Fascinating, emotional stories and documentaries"
+            ],
+            "Runtime": 175,
+            "Countries": [
+                "USA"
+            ],
+            "Original_language": "English",
+            "Spoken_languages": [
+                "English"
+            ],
+            "Description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+            "Studios": [
+                "Blow Out Productions",
+                "To Be Formed",
+                "A24"
+            ],
+            "Film_URL": "https://letterboxd.com/film/you-can-see-everything/",
+            "Similar_Films": [
+                {
+                    "id": "496262",
+                    "slug": "fyre-2018",
+                    "title": "Fyre",
+                    "year": 2018,
+                    "url": "https://letterboxd.com/film/fyre-2018/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/yFsP0BAJhAH3RTXCAnGvI1CtaUb.jpg"
+                },
+                {
+                    "id": "22119",
+                    "slug": "f-for-fake",
+                    "title": "F for Fake",
+                    "year": 1973,
+                    "url": "https://letterboxd.com/film/f-for-fake/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/fVeIDxS73CrosoeVOaefQuCUGZg.jpg"
+                },
+                {
+                    "id": "503384",
+                    "slug": "fyre-fraud",
+                    "title": "Fyre Fraud",
+                    "year": 2019,
+                    "url": "https://letterboxd.com/film/fyre-fraud/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/jeeHE4gDErwulQ9UJjHeLAzV1TG.jpg"
+                },
+                {
+                    "id": "22776",
+                    "slug": "catfish",
+                    "title": "Catfish",
+                    "year": 2010,
+                    "url": "https://letterboxd.com/film/catfish/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/mXNxee2ix6Ke0bSIqFST0UhbVLR.jpg"
+                },
+                {
+                    "id": "400564",
+                    "slug": "jim-andy-the-great-beyond",
+                    "title": "Jim & Andy: The Great Beyond",
+                    "year": 2017,
+                    "url": "https://letterboxd.com/film/jim-andy-the-great-beyond/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/kKzopOFXz9YfsCTqg3XpF0GoypX.jpg"
+                },
+                {
+                    "id": "70792",
+                    "slug": "the-imposter-2012",
+                    "title": "The Imposter",
+                    "year": 2012,
+                    "url": "https://letterboxd.com/film/the-imposter-2012/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/yMaHhVkyFL4U1jJkg9SZKo80T9w.jpg"
+                }
+            ],
+            "Rating_Igor": 5.0,
+            "Rating_Valeria": 4.0
+        },
+        {
+            "id": 271,
+            "Film_title": "Big Hero 6",
+            "Poster_Movie": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/2mxS4wUimwlLmI1xp6QW6NSU361.jpg",
+            "Release_year": 2014,
+            "Director": "Don Hall",
+            "Cast": [
+                "Scott Adsit",
+                "Ryan Potter",
+                "Daniel Henney",
+                "T.J. Miller",
+                "Jamie Chung",
+                "Damon Wayans Jr.",
+                "Genesis Rodriguez",
+                "James Cromwell",
+                "Alan Tudyk",
+                "Maya Rudolph"
+            ],
+            "Average_rating": 3.87,
+            "Genres": [
+                "Science Fiction",
+                "Comedy",
+                "Action",
+                "Family",
+                "Animation",
+                "Adventure"
+            ],
+            "Themes": [
+                "Epic heroes"
+            ],
+            "Nanogenres": [
+                "Emotional and captivating fantasy storytelling",
+                "Superheroes in action-packed battles with villains",
+                "Adorable animals and heartwarming families",
+                "Kids' animated fun and adventure",
+                "Fairy-tale fantasy and enchanted magic"
+            ],
+            "Runtime": 102,
+            "Countries": [
+                "USA"
+            ],
+            "Original_language": "English",
+            "Spoken_languages": [
+                "English"
+            ],
+            "Description": "A special bond develops between plus-sized inflatable robot Baymax, and prodigy Hiro Hamada, who team up with a group of friends to form a band of high-tech heroes.",
+            "Studios": [
+                "Walt Disney Animation Studios"
+            ],
+            "Film_URL": "https://letterboxd.com/film/big-hero-6/",
+            "Similar_Films": [
+                {
+                    "id": "251943",
+                    "slug": "spider-man-into-the-spider-verse",
+                    "title": "Spider-Man: Into the Spider-Verse",
+                    "year": 2018,
+                    "url": "https://letterboxd.com/film/spider-man-into-the-spider-verse/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg"
+                },
+                {
+                    "id": "641574",
+                    "slug": "lightyear-2022",
+                    "title": "Lightyear",
+                    "year": 2022,
+                    "url": "https://letterboxd.com/film/lightyear-2022/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/ox4goZd956BxqJH6iLwhWPL9ct4.jpg"
+                },
+                {
+                    "id": "26476",
+                    "slug": "megamind",
+                    "title": "Megamind",
+                    "year": 2010,
+                    "url": "https://letterboxd.com/film/megamind/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/uZ9ytt3sPTx62XTfN56ILSuYWRe.jpg"
+                },
+                {
+                    "id": "622413",
+                    "slug": "transformers-one",
+                    "title": "Transformers One",
+                    "year": 2024,
+                    "url": "https://letterboxd.com/film/transformers-one/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/iRCgqpdVE4wyLQvGYU3ZP7pAtUc.jpg"
+                },
+                {
+                    "id": "69154",
+                    "slug": "wreck-it-ralph",
+                    "title": "Wreck-It Ralph",
+                    "year": 2012,
+                    "url": "https://letterboxd.com/film/wreck-it-ralph/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/zWoIgZ7mgmPkaZjG0102BSKFIqQ.jpg"
+                },
+                {
+                    "id": "123067",
+                    "slug": "how-to-train-your-dragon-the-hidden-world",
+                    "title": "How to Train Your Dragon: The Hidden World",
+                    "year": 2019,
+                    "url": "https://letterboxd.com/film/how-to-train-your-dragon-the-hidden-world/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/xvx4Yhf0DVH8G4LzNISpMfFBDy2.jpg"
+                }
+            ],
+            "Rating_Igor": 3.0,
+            "Rating_Valeria": 3.5
         }
     ]
 }
