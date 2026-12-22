@@ -1,10 +1,10 @@
 {
     "General_Info": [
         {
-            "Total_Movies": 271,
+            "Total_Movies": 274,
             "Compatibility": 92.1,
-            "Sum_Rating_Igor": 802.0,
-            "Sum_Rating_Valeria": 781.0,
+            "Sum_Rating_Igor": 810.0,
+            "Sum_Rating_Valeria": 790.0,
             "Avatar_Igor": "https://a.ltrbxd.com/resized/avatar/upload/5/9/9/7/8/8/shard/avtr-0-1000-0-1000-crop.jpg",
             "Avatar_Valeria": "https://a.ltrbxd.com/resized/avatar/upload/9/4/0/5/5/6/8/shard/avtr-0-1000-0-1000-crop.jpg"
         }
@@ -23742,6 +23742,252 @@
             ],
             "Rating_Igor": 3.0,
             "Rating_Valeria": 3.5
+        },
+        {
+            "id": 272,
+            "Film_title": "The Passenger",
+            "Poster_Movie": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/4elVCxpRBcqVLPEI2sDC4fIa0Mt.jpg",
+            "Release_year": 2023,
+            "Director": "Carter Smith",
+            "Cast": [
+                "Kyle Gallner",
+                "Johnny Berchtold",
+                "Liza Weil",
+                "Billy Slaughter",
+                "Matthew Laureano",
+                "Jordan Sherley",
+                "Kanesha Washington",
+                "Lupe Leon",
+                "Merah Benoit",
+                "Glendon Ray Hobgood"
+            ],
+            "Average_rating": 3.4,
+            "Genres": [
+                "Horror",
+                "Thriller",
+                "Drama"
+            ],
+            "Themes": [
+                "Intense violence and sexual transgression",
+                "Moving relationship stories"
+            ],
+            "Nanogenres": [
+                "Twisted dark psychological thriller",
+                "Gripping, intense violent crime",
+                "Suspenseful crime thrillers",
+                "Graphic violence and brutal revenge",
+                "Intense political and terrorist thrillers"
+            ],
+            "Runtime": 98,
+            "Countries": [
+                "USA"
+            ],
+            "Original_language": "English",
+            "Spoken_languages": [
+                "English"
+            ],
+            "Description": "Randolph Bradley is perfectly content fading into the background, but when his coworker Benson snaps and goes on a violent killing spree, he’s forced to face his fears and confront his troubled past in order to find a way to survive.",
+            "Studios": [
+                "Blumhouse Productions"
+            ],
+            "Film_URL": "https://letterboxd.com/film/the-passenger-2023/",
+            "Similar_Films": [
+                {
+                    "id": "634949",
+                    "slug": "coming-home-in-the-dark",
+                    "title": "Coming Home in the Dark",
+                    "year": 2021,
+                    "url": "https://letterboxd.com/film/coming-home-in-the-dark/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/ubDpUo7z5Kz8HMz2qv2bS66Y9uo.jpg"
+                },
+                {
+                    "id": "50846",
+                    "slug": "misery",
+                    "title": "Misery",
+                    "year": 1990,
+                    "url": "https://letterboxd.com/film/misery/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/klPO5oh1LOxiPpdDXZo1ADgpKcw.jpg"
+                },
+                {
+                    "id": "332437",
+                    "slug": "you-were-never-really-here",
+                    "title": "You Were Never Really Here",
+                    "year": 2017,
+                    "url": "https://letterboxd.com/film/you-were-never-really-here/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/nx4lUyQNEzJowcF55VAP0TQEaX0.jpg"
+                },
+                {
+                    "id": "47710",
+                    "slug": "funny-games-2007",
+                    "title": "Funny Games",
+                    "year": 2007,
+                    "url": "https://letterboxd.com/film/funny-games-2007/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/zs92sAOh3Q0kDIJkgaJFTBzSFka.jpg"
+                },
+                {
+                    "id": "50788",
+                    "slug": "la-ceremonie",
+                    "title": "La Cérémonie",
+                    "year": 1995,
+                    "url": "https://letterboxd.com/film/la-ceremonie/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/vq2x8JfEoVrdQZqo0fppjw7ZI3d.jpg"
+                },
+                {
+                    "id": "45783",
+                    "slug": "kalifornia",
+                    "title": "Kalifornia",
+                    "year": 1993,
+                    "url": "https://letterboxd.com/film/kalifornia/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/aXyA3UvVaXBoX2zq9zH7NcK5rKT.jpg"
+                }
+            ],
+            "Rating_Igor": 2.5,
+            "Rating_Valeria": 2.5
+        },
+        {
+            "id": 273,
+            "Film_title": "Cold Prey",
+            "Poster_Movie": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/sxYjsslcs5FSsAkEfjr50gAQWNo.jpg",
+            "Release_year": 2006,
+            "Director": "Roar Uthaug",
+            "Cast": [
+                "Ingrid Bolsø Berdal",
+                "Rolf Kristian Larsen",
+                "Tomas Alf Larsen",
+                "Endre Martin Midtstigen",
+                "Viktoria Winge",
+                "Rune Melby",
+                "Erik Skjeggedal",
+                "Tonie Lunde",
+                "Hallvard Holmen"
+            ],
+            "Average_rating": 3.03,
+            "Genres": [
+                "Thriller",
+                "Horror",
+                "Mystery"
+            ],
+            "Themes": [
+                "Horror, the undead and monster classics"
+            ],
+            "Nanogenres": [
+                "Gory, gruesome, and slasher horror",
+                "Creepy, chilling, and terrifying horror",
+                "Terrifying, haunted, and supernatural horror",
+                "Twisted dark psychological thriller",
+                "Sci-fi horror, creatures, and aliens"
+            ],
+            "Runtime": 97,
+            "Countries": [
+                "Norway"
+            ],
+            "Original_language": "Norwegian",
+            "Spoken_languages": [
+                "Norwegian"
+            ],
+            "Description": "When one of them breaks a leg, five friends snowboarding in the Norwegian mountains take shelter in an abandoned ski lodge and soon realize they’re not alone.",
+            "Studios": [
+                "Fantefilm"
+            ],
+            "Film_URL": "https://letterboxd.com/film/cold-prey/",
+            "Similar_Films": [
+                {
+                    "id": "42374",
+                    "slug": "cold-prey-ii",
+                    "title": "Cold Prey II",
+                    "year": 2008,
+                    "url": "https://letterboxd.com/film/cold-prey-ii/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/bDLIGTF9gGbnyJOezqJJ7VO9dv9.jpg"
+                },
+                {
+                    "id": "9178",
+                    "slug": "cold-prey-iii",
+                    "title": "Cold Prey III",
+                    "year": 2010,
+                    "url": "https://letterboxd.com/film/cold-prey-iii/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/ugGa77nQvRT1REmz3L9mEVVZRUO.jpg"
+                }
+            ],
+            "Rating_Igor": 2.5,
+            "Rating_Valeria": 2.5
+        },
+        {
+            "id": 274,
+            "Film_title": "Kung Fu Panda 2",
+            "Poster_Movie": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/mtqqD00vB4PGRt20gWtGqFhrkd0.jpg",
+            "Release_year": 2011,
+            "Director": "Jennifer Yuh Nelson",
+            "Cast": [
+                "Jack Black",
+                "Angelina Jolie",
+                "Dustin Hoffman",
+                "Gary Oldman",
+                "Jackie Chan",
+                "Lucy Liu",
+                "Seth Rogen",
+                "David Cross",
+                "Michelle Yeoh",
+                "James Hong"
+            ],
+            "Average_rating": 3.8,
+            "Genres": [
+                "Family",
+                "Action",
+                "Animation",
+                "Comedy"
+            ],
+            "Themes": [
+                "Epic heroes",
+                "Crude humor and satire"
+            ],
+            "Nanogenres": [
+                "Superheroes in action-packed battles with villains",
+                "Kids' animated fun and adventure",
+                "Emotional and captivating fantasy storytelling",
+                "Adorable animals and heartwarming families",
+                "Action comedy and silly heroics"
+            ],
+            "Runtime": 91,
+            "Countries": [
+                "USA"
+            ],
+            "Original_language": "English",
+            "Spoken_languages": [
+                "English"
+            ],
+            "Description": "Po is finally living the dream as the Dragon Warrior—until a shadow from his past comes roaring back. When the ruthless peacock Lord Shen unleashes a devastating new weapon used to wipe out kung fu masters across the land, Po and the Furious Five race across China to put an end to his plans. But if Po is to have any hope of stopping him, he must first confront the truth of his origins—and find inner peace before his past tears him apart.",
+            "Studios": [
+                "DreamWorks Animation"
+            ],
+            "Film_URL": "https://letterboxd.com/film/kung-fu-panda-2/",
+            "Similar_Films": [
+                {
+                    "id": "47098",
+                    "slug": "kung-fu-panda",
+                    "title": "Kung Fu Panda",
+                    "year": 2008,
+                    "url": "https://letterboxd.com/film/kung-fu-panda/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg"
+                },
+                {
+                    "id": "107197",
+                    "slug": "kung-fu-panda-3",
+                    "title": "Kung Fu Panda 3",
+                    "year": 2016,
+                    "url": "https://letterboxd.com/film/kung-fu-panda-3/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/oajNi4Su39WAByHI6EONu8G8HYn.jpg"
+                },
+                {
+                    "id": "911187",
+                    "slug": "kung-fu-panda-4",
+                    "title": "Kung Fu Panda 4",
+                    "year": 2024,
+                    "url": "https://letterboxd.com/film/kung-fu-panda-4/",
+                    "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg"
+                }
+            ],
+            "Rating_Igor": 3.0,
+            "Rating_Valeria": 4.0
         }
     ]
 }
