@@ -11,9 +11,12 @@ import {
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
 import { useAdminAuth } from "@/hooks/use-admin-auth";
+import { PICKS, type Pick } from "@/lib/filmUtils";
 
 type Status = "idle" | "loading" | "success" | "error";
 type SearchResult = { slug: string; title: string; year: string };
+
+const PICK_LABELS: Record<Pick, string> = { Igor: "Igor", Valeria: "Valéria", Cinema: "Cinema", Others: "Others" };
 
 const RATING_OPTIONS = Array.from({ length: 11 }, (_, i) => i * 0.5);
 function StarRating({ value, onChange, label, color }: { value: number; onChange: (v: number) => void; label: string; color: string }) {
@@ -65,9 +68,10 @@ export default function LogFilmModal() {
   
   const [ratingI, setRatingI] = useState(0);
   const [ratingV, setRatingV] = useState(0);
+  const [pick, setPick] = useState<Pick | null>(null);
   const [status, setStatus] = useState<Status>("idle");
   const [message, setMessage] = useState("");
-  const [stagedFilms, setStagedFilms] = useState<{slug: string, title: string, rating_i: number, rating_v: number}[]>([]);
+  const [stagedFilms, setStagedFilms] = useState<{slug: string, title: string, rating_i: number, rating_v: number, pick: Pick}[]>([]);
 
   const handleSearch = async () => {
     if (!filmName.trim()) return;
@@ -108,8 +112,8 @@ export default function LogFilmModal() {
   const handleStageFilm = () => {
     const slug = mode === "manual" ? manualSlug.trim() : selectedSlug;
     const title = mode === "manual" ? manualSlug.trim() : selectedTitle;
-    if (!slug) return;
-    setStagedFilms([...stagedFilms, { slug, title, rating_i: ratingI, rating_v: ratingV }]);
+    if (!slug || !pick) return;
+    setStagedFilms([...stagedFilms, { slug, title, rating_i: ratingI, rating_v: ratingV, pick }]);
     setFilmName("");
     setFilmYear("");
     setSelectedSlug("");
@@ -118,6 +122,7 @@ export default function LogFilmModal() {
     setSearchResults([]);
     setRatingI(0);
     setRatingV(0);
+    setPick(null);
   };
   
   const handleSubmit = async () => {
@@ -127,7 +132,7 @@ export default function LogFilmModal() {
 
     try {
       const { data, error } = await supabase.functions.invoke("trigger-film-update", {
-        body: { films: stagedFilms.map(f => ({ slug: f.slug, rating_i: f.rating_i, rating_v: f.rating_v })) }, 
+        body: { films: stagedFilms.map(f => ({ slug: `${f.slug}|${f.pick}`, rating_i: f.rating_i, rating_v: f.rating_v })) },
       });
 
       if (error) throw error;
@@ -355,6 +360,28 @@ export default function LogFilmModal() {
                 <StarRating value={ratingV} onChange={setRatingV} label="Valéria ★" color="text-lb-orange" />
               </div>
 
+              <div>
+                <label className="text-[11px] text-lb-text uppercase tracking-wider mb-2 block font-semibold">
+                  Whose pick?
+                </label>
+                <div className="grid grid-cols-4 gap-2">
+                  {PICKS.map((p) => (
+                    <button
+                      key={p}
+                      type="button"
+                      onClick={() => setPick(p)}
+                      className={`text-xs font-bold py-2 rounded-lg border transition-all ${
+                        pick === p
+                          ? "bg-lb-green/15 text-lb-green border-lb-green/30"
+                          : "text-lb-text/50 border-border/20 hover:text-lb-text/70"
+                      }`}
+                    >
+                      {PICK_LABELS[p]}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
               {message && (
                 <div
                   className={`flex items-start gap-3 text-xs p-3.5 rounded-xl border animate-in fade-in slide-in-from-top-2 ${
@@ -376,7 +403,7 @@ export default function LogFilmModal() {
                 type="button" 
                 variant="outline" 
                 onClick={handleStageFilm}
-                disabled={mode === "search" ? !selectedSlug : !manualSlug.trim()}
+                disabled={!pick || (mode === "search" ? !selectedSlug : !manualSlug.trim())}
                 className="w-full border-lb-green/30 text-lb-green hover:bg-lb-green/10"
               >
                 + Adicionar à lista de envio
@@ -386,9 +413,9 @@ export default function LogFilmModal() {
                 <div className="bg-black/20 rounded-lg p-3 space-y-2">
                   <p className="text-[10px] uppercase text-lb-text/50 font-bold">Prontos para enviar:</p>
                   {stagedFilms.map((f, i) => (
-                    <div key={i} className="flex justify-between text-xs text-lb-bright border-b border-white/5 pb-1">
-                      <span>{f.title}</span>
-                      <span className="text-lb-green">{f.rating_i} / {f.rating_v}</span>
+                    <div key={i} className="flex justify-between gap-3 text-xs text-lb-bright border-b border-white/5 pb-1">
+                      <span className="min-w-0 break-words">{f.title}</span>
+                      <span className="text-lb-green shrink-0">{f.rating_i} / {f.rating_v} · {PICK_LABELS[f.pick]}</span>
                     </div>
                   ))}
                 </div>

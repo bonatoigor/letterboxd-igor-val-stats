@@ -10,12 +10,18 @@ PATH_EXCLUDED = 'src/data/watch_next_excluded.json'
 EXCLUDE_RATING = -1
 
 
+def split_pick(raw_slug):
+    """The site sends "<slug>|<pick>" because the deployed function only keeps slug and ratings."""
+    slug, _, pick = raw_slug.partition('|')
+    return slug.strip(), pick.strip()
+
+
 def is_exclusion(item):
     return item.get('rating_i') == EXCLUDE_RATING and item.get('rating_v') == EXCLUDE_RATING
 
 
 def apply_exclusions(queue):
-    exclusions = [item['slug'] for item in queue if is_exclusion(item)]
+    exclusions = [split_pick(item['slug'])[0] for item in queue if is_exclusion(item)]
     if not exclusions:
         return queue
 
@@ -46,14 +52,14 @@ def main():
     # Drain the whole queue in one run instead of one film per scheduled run.
     while queue:
         movie = queue[0]
-        slug = movie['slug']
+        slug, pick = split_pick(movie['slug'])
         r_i = movie['rating_i']
         r_v = movie['rating_v']
 
         print(f"--- Iniciando processamento de: {slug} ---")
 
         try:
-            sys.argv = [sys.argv[0], slug, str(r_i), str(r_v)]
+            sys.argv = [sys.argv[0], slug, str(r_i), str(r_v)] + ([pick] if pick else [])
             update_workflow()
 
             queue.pop(0)

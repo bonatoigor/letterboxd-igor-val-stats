@@ -17,7 +17,7 @@ const handleRetry = async () => {
       const { data, error } = await supabase.functions.invoke("trigger-film-update", {
         body: { 
           films: films.map(film => ({
-            slug: film.slug,
+            slug: film.pick ? `${film.slug}|${film.pick}` : film.slug,
             rating_i: film.rating_i,
             rating_v: film.rating_v
           }))

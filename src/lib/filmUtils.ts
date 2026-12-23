@@ -4,10 +4,16 @@ import coupleWatchedData from "@/data/couple_watched.json";
 import watchedSlugsData from "@/data/watched_slugs.json";
 import watchNextExcludedData from "@/data/watch_next_excluded.json";
 
+// Whose choice the film was. New picks reach the queue as "<slug>|<pick>" because the deployed
+// trigger-film-update function only keeps slug and ratings; process_queue.py splits them.
+export type Pick = "Igor" | "Valeria" | "Cinema" | "Others";
+export const PICKS: Pick[] = ["Igor", "Valeria", "Cinema", "Others"];
+
 export interface FailedFilm {
   slug: string;
   rating_i: number;
   rating_v: number;
+  pick?: Pick;
   timestamp: string;
 }
 
@@ -52,6 +58,7 @@ export interface Movie {
   Similar_Films?: SimilarFilm[];
   Rating_Igor: number;
   Rating_Valeria: number;
+  Pick?: Pick;
 }
 
 export const getGeneralInfo = (): GeneralInfo => filmsData.General_Info[0] as GeneralInfo;

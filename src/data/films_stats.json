@@ -105,7 +105,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 2,
@@ -204,7 +205,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 3,
@@ -266,7 +268,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 4,
@@ -371,7 +374,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 5,
@@ -450,7 +454,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Igor"
         },
         {
             "id": 6,
@@ -532,7 +537,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 7,
@@ -629,7 +635,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 8,
@@ -729,7 +736,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 9,
@@ -810,7 +818,8 @@
                 }
             ],
             "Rating_Igor": 5.0,
-            "Rating_Valeria": 5.0
+            "Rating_Valeria": 5.0,
+            "Pick": "Igor"
         },
         {
             "id": 10,
@@ -851,7 +860,8 @@
             "Film_URL": "https://letterboxd.com/film/attack-on-titan-the-final-chapters-special-1-2023/",
             "Similar_Films": [],
             "Rating_Igor": 5.0,
-            "Rating_Valeria": 5.0
+            "Rating_Valeria": 5.0,
+            "Pick": "Igor"
         },
         {
             "id": 11,
@@ -892,7 +902,8 @@
             "Film_URL": "https://letterboxd.com/film/attack-on-titan-the-final-chapters-special-2/",
             "Similar_Films": [],
             "Rating_Igor": 4.5,
-            "Rating_Valeria": 5.0
+            "Rating_Valeria": 5.0,
+            "Pick": "Igor"
         },
         {
             "id": 12,
@@ -974,7 +985,8 @@
                 }
             ],
             "Rating_Igor": 4.5,
-            "Rating_Valeria": 4.5
+            "Rating_Valeria": 4.5,
+            "Pick": "Igor"
         },
         {
             "id": 13,
@@ -1051,7 +1063,8 @@
                 }
             ],
             "Rating_Igor": 5.0,
-            "Rating_Valeria": 5.0
+            "Rating_Valeria": 5.0,
+            "Pick": "Igor"
         },
         {
             "id": 14,
@@ -1132,7 +1145,8 @@
                 }
             ],
             "Rating_Igor": 5.0,
-            "Rating_Valeria": 5.0
+            "Rating_Valeria": 5.0,
+            "Pick": "Igor"
         },
         {
             "id": 15,
@@ -1225,7 +1239,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 16,
@@ -1327,7 +1342,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 17,
@@ -1427,7 +1443,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 18,
@@ -1503,7 +1520,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 19,
@@ -1605,7 +1623,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Igor"
         },
         {
             "id": 20,
@@ -1711,7 +1730,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 21,
@@ -1754,7 +1774,8 @@
             "Film_URL": "https://letterboxd.com/film/black-mirror-arkangel/",
             "Similar_Films": [],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Others"
         },
         {
             "id": 22,
@@ -1794,7 +1815,8 @@
             "Film_URL": "https://letterboxd.com/film/black-mirror-be-right-back/",
             "Similar_Films": [],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Others"
         },
         {
             "id": 23,
@@ -1838,7 +1860,8 @@
             "Film_URL": "https://letterboxd.com/film/black-mirror-black-museum/",
             "Similar_Films": [],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Others"
         },
         {
             "id": 24,
@@ -1881,7 +1904,8 @@
             "Film_URL": "https://letterboxd.com/film/black-mirror-crocodile/",
             "Similar_Films": [],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Others"
         },
         {
             "id": 25,
@@ -1923,7 +1947,8 @@
             "Film_URL": "https://letterboxd.com/film/black-mirror-eulogy/",
             "Similar_Films": [],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Others"
         },
         {
             "id": 26,
@@ -1965,7 +1990,8 @@
             "Film_URL": "https://letterboxd.com/film/black-mirror-fifteen-million-merits/",
             "Similar_Films": [],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Others"
         },
         {
             "id": 27,
@@ -2008,7 +2034,8 @@
             "Film_URL": "https://letterboxd.com/film/black-mirror-hang-the-dj/",
             "Similar_Films": [],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Others"
         },
         {
             "id": 28,
@@ -2050,7 +2077,8 @@
             "Film_URL": "https://letterboxd.com/film/black-mirror-loch-henry/",
             "Similar_Films": [],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Others"
         },
         {
             "id": 29,
@@ -2092,7 +2120,8 @@
             "Film_URL": "https://letterboxd.com/film/black-mirror-men-against-fire/",
             "Similar_Films": [],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Others"
         },
         {
             "id": 30,
@@ -2133,7 +2162,8 @@
             "Film_URL": "https://letterboxd.com/film/black-mirror-nosedive/",
             "Similar_Films": [],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Others"
         },
         {
             "id": 31,
@@ -2175,7 +2205,8 @@
             "Film_URL": "https://letterboxd.com/film/black-mirror-shut-up-and-dance/",
             "Similar_Films": [],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Others"
         },
         {
             "id": 32,
@@ -2217,7 +2248,8 @@
             "Film_URL": "https://letterboxd.com/film/black-mirror-the-entire-history-of-you/",
             "Similar_Films": [],
             "Rating_Igor": 4.5,
-            "Rating_Valeria": 4.5
+            "Rating_Valeria": 4.5,
+            "Pick": "Others"
         },
         {
             "id": 33,
@@ -2259,7 +2291,8 @@
             "Film_URL": "https://letterboxd.com/film/black-mirror-the-waldo-moment/",
             "Similar_Films": [],
             "Rating_Igor": 1.0,
-            "Rating_Valeria": 1.0
+            "Rating_Valeria": 1.0,
+            "Pick": "Others"
         },
         {
             "id": 34,
@@ -2303,7 +2336,8 @@
             "Film_URL": "https://letterboxd.com/film/black-mirror-uss-callister/",
             "Similar_Films": [],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Others"
         },
         {
             "id": 35,
@@ -2339,7 +2373,8 @@
             "Film_URL": "https://letterboxd.com/film/black-mirror-uss-callister-into-infinity/",
             "Similar_Films": [],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Others"
         },
         {
             "id": 36,
@@ -2380,7 +2415,8 @@
             "Film_URL": "https://letterboxd.com/film/black-mirror-white-bear/",
             "Similar_Films": [],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Others"
         },
         {
             "id": 37,
@@ -2426,7 +2462,8 @@
             "Film_URL": "https://letterboxd.com/film/black-mirror-white-christmas/",
             "Similar_Films": [],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Others"
         },
         {
             "id": 38,
@@ -2489,7 +2526,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Cinema"
         },
         {
             "id": 39,
@@ -2593,7 +2631,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Valeria"
         },
         {
             "id": 40,
@@ -2697,7 +2736,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Valeria"
         },
         {
             "id": 41,
@@ -2802,7 +2842,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 42,
@@ -2906,7 +2947,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 43,
@@ -3007,7 +3049,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 1.0
+            "Rating_Valeria": 1.0,
+            "Pick": "Valeria"
         },
         {
             "id": 44,
@@ -3108,7 +3151,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 45,
@@ -3218,7 +3262,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 46,
@@ -3287,7 +3332,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 47,
@@ -3390,7 +3436,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 48,
@@ -3490,7 +3537,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 49,
@@ -3602,7 +3650,8 @@
                 }
             ],
             "Rating_Igor": 5.0,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 50,
@@ -3680,7 +3729,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Valeria"
         },
         {
             "id": 51,
@@ -3779,7 +3829,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Valeria"
         },
         {
             "id": 52,
@@ -3882,7 +3933,8 @@
                 }
             ],
             "Rating_Igor": 5.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Igor"
         },
         {
             "id": 53,
@@ -3976,7 +4028,8 @@
                 }
             ],
             "Rating_Igor": 4.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 54,
@@ -4024,7 +4077,8 @@
             "Film_URL": "https://letterboxd.com/film/drifting-clouds-1996/",
             "Similar_Films": [],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 55,
@@ -4124,7 +4178,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 56,
@@ -4226,7 +4281,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 57,
@@ -4302,7 +4358,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 58,
@@ -4405,7 +4462,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 59,
@@ -4501,7 +4559,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 1.5
+            "Rating_Valeria": 1.5,
+            "Pick": "Igor"
         },
         {
             "id": 60,
@@ -4572,7 +4631,8 @@
                 }
             ],
             "Rating_Igor": 1.0,
-            "Rating_Valeria": 0.5
+            "Rating_Valeria": 0.5,
+            "Pick": "Igor"
         },
         {
             "id": 61,
@@ -4674,7 +4734,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 62,
@@ -4785,7 +4846,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 63,
@@ -4892,7 +4954,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Valeria"
         },
         {
             "id": 64,
@@ -4993,7 +5056,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 65,
@@ -5093,7 +5157,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 66,
@@ -5200,7 +5265,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 67,
@@ -5295,7 +5361,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Valeria"
         },
         {
             "id": 68,
@@ -5400,7 +5467,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 69,
@@ -5506,7 +5574,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 70,
@@ -5612,7 +5681,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 71,
@@ -5716,7 +5786,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 72,
@@ -5824,7 +5895,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Valeria"
         },
         {
             "id": 73,
@@ -5925,7 +5997,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 74,
@@ -6026,7 +6099,8 @@
                 }
             ],
             "Rating_Igor": 1.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Cinema"
         },
         {
             "id": 75,
@@ -6126,7 +6200,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 76,
@@ -6235,7 +6310,8 @@
                 }
             ],
             "Rating_Igor": 5.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Igor"
         },
         {
             "id": 77,
@@ -6335,7 +6411,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Valeria"
         },
         {
             "id": 78,
@@ -6439,7 +6516,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Valeria"
         },
         {
             "id": 79,
@@ -6541,7 +6619,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Valeria"
         },
         {
             "id": 80,
@@ -6652,7 +6731,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Valeria"
         },
         {
             "id": 81,
@@ -6757,7 +6837,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 82,
@@ -6863,7 +6944,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 83,
@@ -6965,7 +7047,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Valeria"
         },
         {
             "id": 84,
@@ -7024,7 +7107,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 85,
@@ -7125,7 +7209,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 86,
@@ -7204,7 +7289,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Igor"
         },
         {
             "id": 87,
@@ -7271,7 +7357,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Cinema"
         },
         {
             "id": 88,
@@ -7376,7 +7463,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Valeria"
         },
         {
             "id": 89,
@@ -7475,7 +7563,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 90,
@@ -7517,7 +7606,8 @@
             "Film_URL": "https://letterboxd.com/film/medea-1988/",
             "Similar_Films": [],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 91,
@@ -7560,7 +7650,8 @@
             "Film_URL": "https://letterboxd.com/film/morgiana/",
             "Similar_Films": [],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 92,
@@ -7606,7 +7697,8 @@
             "Film_URL": "https://letterboxd.com/film/munchausen/",
             "Similar_Films": [],
             "Rating_Igor": 0.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 93,
@@ -7707,7 +7799,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Valeria"
         },
         {
             "id": 94,
@@ -7807,7 +7900,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 95,
@@ -7867,7 +7961,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 96,
@@ -7967,7 +8062,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 4.5
+            "Rating_Valeria": 4.5,
+            "Pick": "Igor"
         },
         {
             "id": 97,
@@ -8068,7 +8164,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 98,
@@ -8171,7 +8268,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Igor"
         },
         {
             "id": 99,
@@ -8279,7 +8377,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Cinema"
         },
         {
             "id": 100,
@@ -8381,7 +8480,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 101,
@@ -8482,7 +8582,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 4.5
+            "Rating_Valeria": 4.5,
+            "Pick": "Igor"
         },
         {
             "id": 102,
@@ -8583,7 +8684,8 @@
                 }
             ],
             "Rating_Igor": 1.0,
-            "Rating_Valeria": 1.5
+            "Rating_Valeria": 1.5,
+            "Pick": "Valeria"
         },
         {
             "id": 103,
@@ -8646,7 +8748,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Igor"
         },
         {
             "id": 104,
@@ -8749,7 +8852,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 105,
@@ -8852,7 +8956,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 106,
@@ -8953,7 +9058,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 107,
@@ -9053,7 +9159,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 108,
@@ -9156,7 +9263,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Valeria"
         },
         {
             "id": 109,
@@ -9259,7 +9367,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Valeria"
         },
         {
             "id": 110,
@@ -9318,7 +9427,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 111,
@@ -9419,7 +9529,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Cinema"
         },
         {
             "id": 112,
@@ -9462,7 +9573,8 @@
             "Film_URL": "https://letterboxd.com/film/serie-noire/",
             "Similar_Films": [],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 113,
@@ -9563,7 +9675,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 114,
@@ -9674,7 +9787,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 115,
@@ -9763,7 +9877,8 @@
                 }
             ],
             "Rating_Igor": 5.0,
-            "Rating_Valeria": 5.0
+            "Rating_Valeria": 5.0,
+            "Pick": "Igor"
         },
         {
             "id": 116,
@@ -9850,7 +9965,8 @@
                 }
             ],
             "Rating_Igor": 5.0,
-            "Rating_Valeria": 5.0
+            "Rating_Valeria": 5.0,
+            "Pick": "Igor"
         },
         {
             "id": 117,
@@ -9958,7 +10074,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 118,
@@ -10030,7 +10147,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Igor"
         },
         {
             "id": 119,
@@ -10073,7 +10191,8 @@
             "Film_URL": "https://letterboxd.com/film/sisters-2001/",
             "Similar_Films": [],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 120,
@@ -10175,7 +10294,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 121,
@@ -10237,7 +10357,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 122,
@@ -10339,7 +10460,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 123,
@@ -10442,7 +10564,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 0.0
+            "Rating_Valeria": 0.0,
+            "Pick": "Igor"
         },
         {
             "id": 124,
@@ -10483,7 +10606,8 @@
             "Film_URL": "https://letterboxd.com/film/sombre/",
             "Similar_Films": [],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 1.5
+            "Rating_Valeria": 1.5,
+            "Pick": "Valeria"
         },
         {
             "id": 125,
@@ -10526,7 +10650,8 @@
             "Film_URL": "https://letterboxd.com/film/south-park-the-end-of-obesity/",
             "Similar_Films": [],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 126,
@@ -10626,7 +10751,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 4.5
+            "Rating_Valeria": 4.5,
+            "Pick": "Valeria"
         },
         {
             "id": 127,
@@ -10697,7 +10823,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 1.5
+            "Rating_Valeria": 1.5,
+            "Pick": "Igor"
         },
         {
             "id": 128,
@@ -10800,7 +10927,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Igor"
         },
         {
             "id": 129,
@@ -10906,7 +11034,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Valeria"
         },
         {
             "id": 130,
@@ -10969,7 +11098,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Valeria"
         },
         {
             "id": 131,
@@ -11041,7 +11171,8 @@
                 }
             ],
             "Rating_Igor": 4.5,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Igor"
         },
         {
             "id": 132,
@@ -11139,7 +11270,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 133,
@@ -11243,7 +11375,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 134,
@@ -11305,7 +11438,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Valeria"
         },
         {
             "id": 135,
@@ -11406,7 +11540,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 136,
@@ -11508,7 +11643,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 137,
@@ -11583,7 +11719,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 138,
@@ -11685,7 +11822,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 139,
@@ -11789,7 +11927,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 140,
@@ -11883,7 +12022,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 141,
@@ -11969,7 +12109,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Igor"
         },
         {
             "id": 142,
@@ -12010,7 +12151,8 @@
             "Film_URL": "https://letterboxd.com/film/the-fury-of-a-patient-man/",
             "Similar_Films": [],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Valeria"
         },
         {
             "id": 143,
@@ -12115,7 +12257,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 4.5
+            "Rating_Valeria": 4.5,
+            "Pick": "Valeria"
         },
         {
             "id": 144,
@@ -12179,7 +12322,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 145,
@@ -12284,7 +12428,8 @@
                 }
             ],
             "Rating_Igor": 1.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Valeria"
         },
         {
             "id": 146,
@@ -12389,7 +12534,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 147,
@@ -12492,7 +12638,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 148,
@@ -12598,7 +12745,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 149,
@@ -12656,7 +12804,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 150,
@@ -12757,7 +12906,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Valeria"
         },
         {
             "id": 151,
@@ -12864,7 +13014,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 152,
@@ -12968,7 +13119,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 153,
@@ -13067,7 +13219,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Valeria"
         },
         {
             "id": 154,
@@ -13098,7 +13251,8 @@
             "Film_URL": "https://letterboxd.com/film/the-snow-wolf-a-winters-tale/",
             "Similar_Films": [],
             "Rating_Igor": 4.5,
-            "Rating_Valeria": 5.0
+            "Rating_Valeria": 5.0,
+            "Pick": "Igor"
         },
         {
             "id": 155,
@@ -13198,7 +13352,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Valeria"
         },
         {
             "id": 156,
@@ -13270,7 +13425,8 @@
                 }
             ],
             "Rating_Igor": 1.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Valeria"
         },
         {
             "id": 157,
@@ -13342,7 +13498,8 @@
                 }
             ],
             "Rating_Igor": 1.0,
-            "Rating_Valeria": 1.0
+            "Rating_Valeria": 1.0,
+            "Pick": "Valeria"
         },
         {
             "id": 158,
@@ -13449,7 +13606,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Valeria"
         },
         {
             "id": 159,
@@ -13551,7 +13709,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 160,
@@ -13654,7 +13813,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Valeria"
         },
         {
             "id": 161,
@@ -13756,7 +13916,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Cinema"
         },
         {
             "id": 162,
@@ -13858,7 +14019,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 163,
@@ -13962,7 +14124,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Valeria"
         },
         {
             "id": 164,
@@ -14063,7 +14226,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Valeria"
         },
         {
             "id": 165,
@@ -14164,7 +14328,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 166,
@@ -14227,7 +14392,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Valeria"
         },
         {
             "id": 167,
@@ -14329,7 +14495,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Valeria"
         },
         {
             "id": 168,
@@ -14389,7 +14556,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Valeria"
         },
         {
             "id": 169,
@@ -14491,7 +14659,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 170,
@@ -14559,7 +14728,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 171,
@@ -14665,7 +14835,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 1.5
+            "Rating_Valeria": 1.5,
+            "Pick": "Igor"
         },
         {
             "id": 172,
@@ -14762,7 +14933,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Valeria"
         },
         {
             "id": 173,
@@ -14826,7 +14998,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Cinema"
         },
         {
             "id": 174,
@@ -14896,7 +15069,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 4.5
+            "Rating_Valeria": 4.5,
+            "Pick": "Igor"
         },
         {
             "id": 175,
@@ -14969,7 +15143,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Cinema"
         },
         {
             "id": 176,
@@ -15072,7 +15247,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 177,
@@ -15172,7 +15348,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 178,
@@ -15273,7 +15450,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Valeria"
         },
         {
             "id": 179,
@@ -15371,7 +15549,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Valeria"
         },
         {
             "id": 180,
@@ -15461,7 +15640,8 @@
                     "url": "https://letterboxd.com/film/modern-times/",
                     "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/AthaPakkuCLROdKxtRbKWclkDBK.jpg"
                 }
-            ]
+            ],
+            "Pick": "Valeria"
         },
         {
             "id": 181,
@@ -15556,7 +15736,8 @@
                     "url": "https://letterboxd.com/film/the-protege/",
                     "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/iQUj7MptHUlcXpaMLrqRNZRxGA9.jpg"
                 }
-            ]
+            ],
+            "Pick": "Igor"
         },
         {
             "id": 182,
@@ -15650,7 +15831,8 @@
                     "url": "https://letterboxd.com/film/i-spit-on-your-grave/",
                     "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/nMCkOo26GtISoxJmpkTAJyMqBO8.jpg"
                 }
-            ]
+            ],
+            "Pick": "Valeria"
         },
         {
             "id": 183,
@@ -15744,7 +15926,8 @@
                     "url": "https://letterboxd.com/film/diary-of-the-dead/",
                     "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/tGktSJW5dPf8QIjmcqum4KOEZPZ.jpg"
                 }
-            ]
+            ],
+            "Pick": "Valeria"
         },
         {
             "id": 184,
@@ -15830,7 +16013,8 @@
                     "url": "https://letterboxd.com/film/wrong-turn-6-last-resort/",
                     "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/cV1biK7jlHVXlQ7ErYe5MUSBGcx.jpg"
                 }
-            ]
+            ],
+            "Pick": "Igor"
         },
         {
             "id": 185,
@@ -15925,7 +16109,8 @@
                     "url": "https://letterboxd.com/film/on-the-beach/",
                     "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/lTDuj5zalrI0fpQel7UfPHTexTK.jpg"
                 }
-            ]
+            ],
+            "Pick": "Valeria"
         },
         {
             "id": 186,
@@ -16010,7 +16195,8 @@
                     "url": "https://letterboxd.com/film/wrong-turn-6-last-resort/",
                     "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/cV1biK7jlHVXlQ7ErYe5MUSBGcx.jpg"
                 }
-            ]
+            ],
+            "Pick": "Igor"
         },
         {
             "id": 187,
@@ -16104,7 +16290,8 @@
                     "url": "https://letterboxd.com/film/on-the-beach/",
                     "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/lTDuj5zalrI0fpQel7UfPHTexTK.jpg"
                 }
-            ]
+            ],
+            "Pick": "Valeria"
         },
         {
             "id": 188,
@@ -16196,7 +16383,8 @@
                     "url": "https://letterboxd.com/film/zombieland/",
                     "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/dUkAmAyPVqubSBNRjRqCgHggZcK.jpg"
                 }
-            ]
+            ],
+            "Pick": "Igor"
         },
         {
             "id": 189,
@@ -16251,7 +16439,8 @@
                     "url": "https://letterboxd.com/film/the-cell-2/",
                     "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/c6r89osQfchdtnQiB5snCg7uTqb.jpg"
                 }
-            ]
+            ],
+            "Pick": "Valeria"
         },
         {
             "id": 190,
@@ -16344,7 +16533,8 @@
                     "url": "https://letterboxd.com/film/hellraiser/",
                     "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/3Z0oPHyLnk3Vx6ZMC1MiVwIrKhO.jpg"
                 }
-            ]
+            ],
+            "Pick": "Valeria"
         },
         {
             "id": 191,
@@ -16442,7 +16632,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 192,
@@ -16543,7 +16734,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Valeria"
         },
         {
             "id": 193,
@@ -16633,7 +16825,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 194,
@@ -16738,7 +16931,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 195,
@@ -16846,7 +17040,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 196,
@@ -16946,7 +17141,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Valeria"
         },
         {
             "id": 197,
@@ -17046,7 +17242,8 @@
                 }
             ],
             "Rating_Igor": 1.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Cinema"
         },
         {
             "id": 198,
@@ -17147,7 +17344,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 199,
@@ -17213,7 +17411,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Valeria"
         },
         {
             "id": 200,
@@ -17277,7 +17476,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 201,
@@ -17381,7 +17581,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Valeria"
         },
         {
             "id": 202,
@@ -17475,7 +17676,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Igor"
         },
         {
             "id": 203,
@@ -17568,7 +17770,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Igor"
         },
         {
             "id": 204,
@@ -17659,7 +17862,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 205,
@@ -17752,7 +17956,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 206,
@@ -17843,7 +18048,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 207,
@@ -17933,7 +18139,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Valeria"
         },
         {
             "id": 208,
@@ -18037,7 +18244,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 209,
@@ -18081,7 +18289,8 @@
             "Film_URL": "https://letterboxd.com/film/man-on-the-roof/",
             "Similar_Films": [],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 210,
@@ -18182,7 +18391,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 211,
@@ -18251,7 +18461,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 1.5
+            "Rating_Valeria": 1.5,
+            "Pick": "Valeria"
         },
         {
             "id": 212,
@@ -18360,7 +18571,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 213,
@@ -18465,7 +18677,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Cinema"
         },
         {
             "id": 214,
@@ -18563,7 +18776,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Igor"
         },
         {
             "id": 215,
@@ -18662,7 +18876,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 216,
@@ -18728,7 +18943,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 217,
@@ -18771,7 +18987,8 @@
             "Film_URL": "https://letterboxd.com/film/history-of-the-occult/",
             "Similar_Films": [],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Cinema"
         },
         {
             "id": 218,
@@ -18876,7 +19093,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 219,
@@ -18979,7 +19197,8 @@
                 }
             ],
             "Rating_Igor": 1.0,
-            "Rating_Valeria": 0.5
+            "Rating_Valeria": 0.5,
+            "Pick": "Igor"
         },
         {
             "id": 220,
@@ -19085,7 +19304,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 221,
@@ -19191,7 +19411,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 222,
@@ -19302,7 +19523,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 223,
@@ -19405,7 +19627,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 224,
@@ -19499,7 +19722,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Valeria"
         },
         {
             "id": 225,
@@ -19606,7 +19830,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 226,
@@ -19710,7 +19935,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 227,
@@ -19777,7 +20003,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 228,
@@ -19882,7 +20109,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Valeria"
         },
         {
             "id": 229,
@@ -19987,7 +20215,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Valeria"
         },
         {
             "id": 230,
@@ -20090,7 +20319,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 231,
@@ -20136,7 +20366,8 @@
             "Film_URL": "https://letterboxd.com/film/the-house-2021/",
             "Similar_Films": [],
             "Rating_Igor": 1.5,
-            "Rating_Valeria": 0.5
+            "Rating_Valeria": 0.5,
+            "Pick": "Valeria"
         },
         {
             "id": 232,
@@ -20207,7 +20438,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Igor"
         },
         {
             "id": 233,
@@ -20307,7 +20539,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 234,
@@ -20409,7 +20642,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Valeria"
         },
         {
             "id": 235,
@@ -20514,7 +20748,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 1.0
+            "Rating_Valeria": 1.0,
+            "Pick": "Valeria"
         },
         {
             "id": 236,
@@ -20608,7 +20843,8 @@
                 }
             ],
             "Rating_Igor": 1.0,
-            "Rating_Valeria": 1.5
+            "Rating_Valeria": 1.5,
+            "Pick": "Igor"
         },
         {
             "id": 237,
@@ -20658,7 +20894,8 @@
             "Film_URL": "https://letterboxd.com/film/frontiers/",
             "Similar_Films": [],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Valeria"
         },
         {
             "id": 238,
@@ -20743,7 +20980,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 239,
@@ -20845,7 +21083,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 240,
@@ -20914,7 +21153,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Valeria"
         },
         {
             "id": 241,
@@ -20988,7 +21228,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 242,
@@ -21088,7 +21329,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 243,
@@ -21149,7 +21391,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 244,
@@ -21209,7 +21452,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Valeria"
         },
         {
             "id": 245,
@@ -21296,7 +21540,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Cinema"
         },
         {
             "id": 246,
@@ -21379,7 +21624,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 247,
@@ -21483,7 +21729,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 248,
@@ -21585,7 +21832,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Valeria"
         },
         {
             "id": 249,
@@ -21694,7 +21942,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Cinema"
         },
         {
             "id": 250,
@@ -21772,7 +22021,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 251,
@@ -21874,7 +22124,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 252,
@@ -21979,7 +22230,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 253,
@@ -22022,7 +22274,8 @@
             "Film_URL": "https://letterboxd.com/film/nathan-for-you-finding-frances/",
             "Similar_Films": [],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Igor"
         },
         {
             "id": 254,
@@ -22127,7 +22380,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Valeria"
         },
         {
             "id": 255,
@@ -22232,7 +22486,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Valeria"
         },
         {
             "id": 256,
@@ -22335,7 +22590,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 257,
@@ -22439,7 +22695,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Valeria"
         },
         {
             "id": 258,
@@ -22540,7 +22797,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 259,
@@ -22643,7 +22901,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 260,
@@ -22745,7 +23004,8 @@
                 }
             ],
             "Rating_Igor": 3.5,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 261,
@@ -22850,7 +23110,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 262,
@@ -22949,7 +23210,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         },
         {
             "id": 263,
@@ -23023,7 +23285,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Valeria"
         },
         {
             "id": 264,
@@ -23072,7 +23335,8 @@
             "Film_URL": "https://letterboxd.com/film/serpents-path-2024/",
             "Similar_Films": [],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Igor"
         },
         {
             "id": 265,
@@ -23173,7 +23437,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Igor"
         },
         {
             "id": 266,
@@ -23240,7 +23505,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Valeria"
         },
         {
             "id": 267,
@@ -23344,7 +23610,8 @@
                 }
             ],
             "Rating_Igor": 4.0,
-            "Rating_Valeria": 3.0
+            "Rating_Valeria": 3.0,
+            "Pick": "Valeria"
         },
         {
             "id": 268,
@@ -23441,7 +23708,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 1.0
+            "Rating_Valeria": 1.0,
+            "Pick": "Valeria"
         },
         {
             "id": 269,
@@ -23544,7 +23812,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Valeria"
         },
         {
             "id": 270,
@@ -23638,7 +23907,8 @@
                 }
             ],
             "Rating_Igor": 5.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Cinema"
         },
         {
             "id": 271,
@@ -23741,7 +24011,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 3.5
+            "Rating_Valeria": 3.5,
+            "Pick": "Igor"
         },
         {
             "id": 272,
@@ -23842,7 +24113,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Valeria"
         },
         {
             "id": 273,
@@ -23909,7 +24181,8 @@
                 }
             ],
             "Rating_Igor": 2.5,
-            "Rating_Valeria": 2.5
+            "Rating_Valeria": 2.5,
+            "Pick": "Valeria"
         },
         {
             "id": 274,
@@ -23987,7 +24260,8 @@
                 }
             ],
             "Rating_Igor": 3.0,
-            "Rating_Valeria": 4.0
+            "Rating_Valeria": 4.0,
+            "Pick": "Valeria"
         },
         {
             "id": 275,
@@ -24083,7 +24357,8 @@
                 }
             ],
             "Rating_Igor": 2.0,
-            "Rating_Valeria": 2.0
+            "Rating_Valeria": 2.0,
+            "Pick": "Igor"
         }
     ]
 }

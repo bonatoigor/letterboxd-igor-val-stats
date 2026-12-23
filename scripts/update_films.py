@@ -12,6 +12,7 @@ MAX_RETRIES = 3
 INITIAL_BACKOFF = 30  # seconds
 TMDB_API_KEY = "9db1612712db88e78b09c26a17aa0c35"
 MAX_SIMILAR = 6
+PICKS = ("Igor", "Valeria", "Cinema", "Others")
 
 # ISO 639-1 code -> full language name, matching the naming already used in films_stats.json.
 LANGUAGE_NAMES = {
@@ -163,12 +164,13 @@ def tmdb_countries_by_search(title, year):
 
 def update_workflow():
     if len(sys.argv) < 4:
-        print("Uso: python script.py <slug> <nota_igor> <nota_valeria>")
+        print("Uso: python script.py <slug> <nota_igor> <nota_valeria> [pick]")
         return
 
     slug = sys.argv[1]
     nota_igor = float(sys.argv[2])
     nota_valeria = float(sys.argv[3])
+    pick = sys.argv[4] if len(sys.argv) > 4 and sys.argv[4] in PICKS else None
 
     path_json = 'src/data/films_stats.json'
     path_bkp = 'src/data/films_stats_bkp.json'
@@ -211,6 +213,7 @@ def update_workflow():
                             "slug": slug,
                             "rating_i": nota_igor,
                             "rating_v": nota_valeria,
+                            **({"pick": pick} if pick else {}),
                             "timestamp": time.strftime("%Y-%m-%d %H:%M:%S")
                         })
                         
@@ -248,6 +251,8 @@ def update_workflow():
         "Rating_Igor": nota_igor,
         "Rating_Valeria": nota_valeria
     }
+    if pick:
+        new_movie["Pick"] = pick
 
     banco["Movies_Info"].append(new_movie)
 
