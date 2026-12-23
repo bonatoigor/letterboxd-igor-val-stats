@@ -415,6 +415,39 @@ export function getCriticGap(movies: Movie[], limit = 4): { above: CriticGapItem
   };
 }
 
+// --- Whose pick ---
+
+export interface PickStats {
+  pick: Pick;
+  count: number;
+  share: number;
+  avgIgor: number;
+  avgValeria: number;
+  avgCouple: number;
+  best: Movie | null;
+}
+
+// Counts use every film; averages and the best pick only use films both of us rated.
+export function getPickStats(movies: Movie[]): PickStats[] {
+  return PICKS.map((pick) => {
+    const picked = movies.filter((m) => m.Pick === pick);
+    const rated = picked.filter(isRatedByBoth);
+    const avg = (score: (m: Movie) => number) =>
+      rated.length ? rated.reduce((acc, m) => acc + score(m), 0) / rated.length : 0;
+    const couple = (m: Movie) => (m.Rating_Igor + m.Rating_Valeria) / 2;
+    const best = [...rated].sort((a, b) => couple(b) - couple(a) || b.Average_rating - a.Average_rating)[0] ?? null;
+    return {
+      pick,
+      count: picked.length,
+      share: movies.length ? (picked.length / movies.length) * 100 : 0,
+      avgIgor: avg((m) => m.Rating_Igor),
+      avgValeria: avg((m) => m.Rating_Valeria),
+      avgCouple: avg(couple),
+      best,
+    };
+  });
+}
+
 // --- Watch next ---
 
 export interface Recommendation {

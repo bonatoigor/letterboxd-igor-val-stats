@@ -15,6 +15,7 @@ import FilmListModal from "@/components/FilmListModal";
 import DisagreementGrid from "@/components/DisagreementGrid";
 import RatingDuel from "@/components/RatingDuel";
 import WatchNextGrid from "@/components/WatchNextGrid";
+import PickStatsSection from "@/components/PickStatsSection";
 import {
   getGeneralInfo,
   getMovies,
@@ -41,7 +42,9 @@ import {
   getRatingDistribution,
   getRaterStats,
   getCriticGap,
+  getPickStats,
   Movie,
+  Pick,
 } from "@/lib/filmUtils";
 
 const info = getGeneralInfo();
@@ -69,6 +72,8 @@ const raterStats = getRaterStats(movies);
 const ratingDistribution = getRatingDistribution(movies);
 const genreGaps = getGenreRatingsByPerson(movies);
 const criticGap = getCriticGap(movies);
+const pickStats = getPickStats(movies);
+const PICK_TITLES: Record<Pick, string> = { Igor: "Igor's Picks", Valeria: "Valéria's Picks", Cinema: "Cinema", Others: "Others" };
 
 type FilterType = "Genres" | "Themes" | "Nanogenres" | "Countries" | "Director" | "Cast" | "Spoken_languages";
 
@@ -89,6 +94,12 @@ const Index = () => {
     const filtered = filterMovies(field, name);
     setModalTitle(name);
     setModalMovies(filtered);
+    setModalOpen(true);
+  }, []);
+
+  const handlePickClick = useCallback((pick: Pick) => {
+    setModalTitle(PICK_TITLES[pick]);
+    setModalMovies(movies.filter((m) => m.Pick === pick));
     setModalOpen(true);
   }, []);
 
@@ -123,6 +134,7 @@ const Index = () => {
 
         <DisagreementGrid movies={disagreements} />
         <RatingDuel stats={raterStats} distribution={ratingDistribution} genreGaps={genreGaps} criticGap={criticGap} />
+        <PickStatsSection stats={pickStats} onPickClick={handlePickClick} />
 
         <CastGrid data={topActors} onActorClick={handleCountClick("Cast")} />
         <WorldMapChart movies={movies} />
